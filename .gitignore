@@ -1,0 +1,18 @@
+# Backend
+/backend/target/
+/backend/.idea/
+/backend/.project
+/backend/.classpath
+/backend/.settings/
+
+# Frontend
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.eslintcache
+/frontend/.vite
+/frontend/.DS_Store
+
+# Mac
+.DS_Store
+
+
